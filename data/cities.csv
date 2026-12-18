@@ -1,0 +1,219 @@
+slug,city,country,country_code,airports,price_level,basis
+aarhus,Aarhus,Denmark,DK,AAR,1.16,modelled
+aberdeen,Aberdeen,United Kingdom,GB,ABZ,1.06,modelled
+alicante,Alicante,Spain,ES,ALC,0.69,modelled
+amsterdam,Amsterdam,Netherlands,NL,AMS,0.99,market
+ankara,Ankara,Turkey,TR,ESB,0.6,modelled
+antalya,Antalya,Turkey,TR,AYT,0.6,modelled
+antwerp,Antwerp,Belgium,BE,ANR,0.9,modelled
+athens,Athens,Greece,GR,ATH,0.67,modelled
+augsburg,Augsburg,Germany,DE,,0.91,modelled
+avignon,Avignon,France,FR,AVN,0.97,modelled
+baden-baden,Baden-Baden,Germany,DE,,1.23,modelled
+barcelona,Barcelona,Spain,ES,GRO REU BCN,0.69,market
+bari,Bari,Italy,IT,BRI,1.05,modelled
+basel,Basel,Switzerland,CH,BSL,1.6,market
+bath,Bath,United Kingdom,GB,,1.07,modelled
+belfast,Belfast,United Kingdom,GB,BFS,1.04,modelled
+belgrade,Belgrade,Serbia,RS,BEG,0.64,modelled
+bergamo,Bergamo,Italy,IT,,0.88,modelled
+bergen,Bergen,Norway,NO,BGO,1.24,market
+berlin,Berlin,Germany,DE,BER,0.98,market
+bern,Bern,Switzerland,CH,BRN,1.16,modelled
+biarritz,Biarritz,France,FR,BIQ,0.9,modelled
+bilbao,Bilbao,Spain,ES,BIO,0.83,modelled
+billund,Billund,Denmark,DK,BLL,1.16,modelled
+birmingham,Birmingham,United Kingdom,GB,BHX,1.01,modelled
+bled,Bled,Slovenia,SI,,0.82,modelled
+bodrum,Bodrum,Turkey,TR,BJV,0.67,modelled
+bologna,Bologna,Italy,IT,BLQ,0.92,modelled
+bonn,Bonn,Germany,DE,,1.07,modelled
+bordeaux,Bordeaux,France,FR,BOD,0.87,modelled
+braga,Braga,Portugal,PT,,0.79,modelled
+bratislava,Bratislava,Slovakia,SK,BTS,0.76,modelled
+bremen,Bremen,Germany,DE,BRE,1.09,modelled
+brighton,Brighton,United Kingdom,GB,,1.09,modelled
+bristol,Bristol,United Kingdom,GB,BRS,1.04,modelled
+brno,Brno,Czech Republic,CZ,BRQ,0.77,modelled
+bruges,Bruges,Belgium,BE,,0.95,modelled
+brussels,Brussels,Belgium,BE,LGG BRU CRL,0.9,market
+bucharest,Bucharest,Romania,RO,OTP,0.64,modelled
+budapest,Budapest,Hungary,HU,BUD,0.67,market
+cagliari,Cagliari,Italy,IT,CAG,1.12,modelled
+cambridge,Cambridge,United Kingdom,GB,,1.09,modelled
+cannes,Cannes,France,FR,,1.07,modelled
+cardiff,Cardiff,United Kingdom,GB,CWL,1.01,modelled
+catania,Catania,Italy,IT,CTA,1.09,modelled
+cesky-krumlov,Cesky Krumlov,Czech Republic,CZ,,0.84,modelled
+chamonix,Chamonix,France,FR,,1.15,modelled
+charleroi,Charleroi,Belgium,BE,,0.88,modelled
+cluj-napoca,Cluj-Napoca,Romania,RO,CLJ,0.64,modelled
+coimbra,Coimbra,Portugal,PT,,0.62,modelled
+cologne,Cologne,Germany,DE,CGN,1.07,market
+como,Como,Italy,IT,,0.89,modelled
+copenhagen,Copenhagen,Denmark,DK,CPH,1.2,market
+cordoba,Cordoba,Spain,ES,,0.75,modelled
+corfu,Corfu,Greece,GR,CFU,0.7,modelled
+cork,Cork,Ireland,IE,ORK,1.07,modelled
+davos,Davos,Switzerland,CH,,1.28,modelled
+debrecen,Debrecen,Hungary,HU,DEB,0.67,modelled
+dijon,Dijon,France,FR,,0.88,modelled
+dortmund,Dortmund,Germany,DE,DTM,1.07,modelled
+dresden,Dresden,Germany,DE,DRS,0.95,modelled
+dublin,Dublin,Ireland,IE,DUB,1.09,modelled
+dubrovnik,Dubrovnik,Croatia,HR,DBV,0.94,modelled
+dusseldorf,Dusseldorf,Germany,DE,DUS NRN,1.13,market
+edinburgh,Edinburgh,United Kingdom,GB,EDI,1.04,modelled
+eindhoven,Eindhoven,Netherlands,NL,EIN,1.27,market
+essen,Essen,Germany,DE,,1.07,modelled
+faro,Faro,Portugal,PT,FAO,0.62,modelled
+florence,Florence,Italy,IT,PSA FLR,1.29,market
+frankfurt,Frankfurt,Germany,DE,FRA HHN,1.16,market
+freiburg,Freiburg,Germany,DE,,1.19,modelled
+funchal,Funchal,Portugal,PT,FNC,0.67,modelled
+galway,Galway,Ireland,IE,,1.07,modelled
+gdansk,Gdansk,Poland,PL,GDN,0.92,modelled
+geneva,Geneva,Switzerland,CH,GVA,1.15,market
+genoa,Genoa,Italy,IT,GOA,0.92,modelled
+ghent,Ghent,Belgium,BE,,0.92,modelled
+girona,Girona,Spain,ES,,0.69,modelled
+glasgow,Glasgow,United Kingdom,GB,GLA,1.04,modelled
+gothenburg,Gothenburg,Sweden,SE,GOT,1.32,modelled
+granada,Granada,Spain,ES,GRX,0.75,modelled
+graz,Graz,Austria,AT,GRZ,0.84,modelled
+grenoble,Grenoble,France,FR,GNB,0.91,modelled
+groningen,Groningen,Netherlands,NL,GRQ,1.01,modelled
+hamburg,Hamburg,Germany,DE,HAM,1.14,market
+hanover,Hanover,Germany,DE,HAJ,1.09,modelled
+heidelberg,Heidelberg,Germany,DE,,1.14,modelled
+helsinki,Helsinki,Finland,FI,HEL,0.97,market
+heraklion,Heraklion,Greece,GR,HER,0.7,modelled
+ibiza,Ibiza,Spain,ES,IBZ,0.83,modelled
+innsbruck,Innsbruck,Austria,AT,INN,0.99,modelled
+interlaken,Interlaken,Switzerland,CH,,1.22,modelled
+inverness,Inverness,United Kingdom,GB,INV,1.09,modelled
+istanbul,Istanbul,Turkey,TR,IST,0.64,modelled
+izmir,Izmir,Turkey,TR,ADB,0.6,modelled
+jurmala,Jurmala,Latvia,LV,,0.74,modelled
+karlovy-vary,Karlovy Vary,Czech Republic,CZ,KLV,0.84,modelled
+karlsruhe,Karlsruhe,Germany,DE,FKB,1.19,modelled
+katowice,Katowice,Poland,PL,KTW,0.9,modelled
+kaunas,Kaunas,Lithuania,LT,KUN,0.68,modelled
+klagenfurt,Klagenfurt,Austria,AT,KLU,0.86,modelled
+klaipeda,Klaipeda,Lithuania,LT,PLQ,0.71,modelled
+kosice,Kosice,Slovakia,SK,KSC,0.67,modelled
+krakow,Krakow,Poland,PL,KRK,0.93,modelled
+larnaca,Larnaca,Cyprus,CY,LCA,0.67,modelled
+las-palmas,Las Palmas,Spain,ES,LPA,0.73,modelled
+lausanne,Lausanne,Switzerland,CH,,1.15,modelled
+leeds,Leeds,United Kingdom,GB,LBA,1.01,modelled
+leipzig,Leipzig,Germany,DE,LEJ,0.95,modelled
+liege,Liege,Belgium,BE,,0.9,modelled
+lille,Lille,France,FR,LIL,0.9,modelled
+limassol,Limassol,Cyprus,CY,,0.67,modelled
+linz,Linz,Austria,AT,LNZ,0.84,modelled
+lisbon,Lisbon,Portugal,PT,LIS,0.59,market
+liverpool,Liverpool,United Kingdom,GB,LPL,1.01,modelled
+ljubljana,Ljubljana,Slovenia,SI,LJU,0.8,modelled
+lodz,Lodz,Poland,PL,,0.89,modelled
+london,London,United Kingdom,GB,LHR LGW STN LTN LCY,1.15,market
+lucerne,Lucerne,Switzerland,CH,,1.16,modelled
+lugano,Lugano,Switzerland,CH,LUG,1.16,modelled
+luxembourg,Luxembourg,Luxembourg,LU,LUX,0.95,modelled
+lyon,Lyon,France,FR,LYS,0.9,modelled
+maastricht,Maastricht,Netherlands,NL,MST,1.01,modelled
+madrid,Madrid,Spain,ES,MAD,0.79,market
+mainz,Mainz,Germany,DE,,1.16,modelled
+malaga,Malaga,Spain,ES,AGP,0.59,market
+malmo,Malmo,Sweden,SE,MMX,1.14,modelled
+manchester,Manchester,United Kingdom,GB,MAN,1.01,modelled
+mannheim,Mannheim,Germany,DE,,1.13,modelled
+marbella,Marbella,Spain,ES,,0.66,modelled
+marseille,Marseille,France,FR,MRS,0.97,modelled
+milan,Milan,Italy,IT,TRN MXP LIN BGY,0.88,market
+monaco,Monaco,Monaco,MC,,1.18,modelled
+montpellier,Montpellier,France,FR,MPL,0.88,modelled
+montreux,Montreux,Switzerland,CH,,1.15,modelled
+munich,Munich,Germany,DE,MUC FMM,0.94,market
+munster,Munster,Germany,DE,FMO,1.05,modelled
+mykonos,Mykonos,Greece,GR,JMK,0.94,modelled
+nantes,Nantes,France,FR,NTE,0.87,modelled
+naples,Naples,Italy,IT,NAP,1.18,modelled
+new-york,New York,United States,US,JFK EWR LGA,1.44,market
+newcastle,Newcastle,United Kingdom,GB,NCL,1.01,modelled
+nice,Nice,France,FR,NCE,1.07,market
+nuremberg,Nuremberg,Germany,DE,NUE,0.9,modelled
+odense,Odense,Denmark,DK,,1.16,modelled
+oslo,Oslo,Norway,NO,RYG OSL TRF,1.04,market
+oxford,Oxford,United Kingdom,GB,,1.09,modelled
+palermo,Palermo,Italy,IT,PMO,1.09,modelled
+palma,Palma de Mallorca,Spain,ES,PMI,0.76,modelled
+paphos,Paphos,Cyprus,CY,PFO,0.67,modelled
+paris,Paris,France,FR,CDG ORY BVA,0.94,market
+parnu,Parnu,Estonia,EE,,0.77,modelled
+pisa,Pisa,Italy,IT,,1.18,modelled
+podgorica,Podgorica,Montenegro,ME,TGD,0.67,modelled
+porto,Porto,Portugal,PT,OPO,0.82,market
+potsdam,Potsdam,Germany,DE,,0.98,modelled
+poznan,Poznan,Poland,PL,POZ,0.9,modelled
+prague,Prague,Czech Republic,CZ,PRG,1.09,market
+pula,Pula,Croatia,HR,PUY,0.81,modelled
+regensburg,Regensburg,Germany,DE,,0.91,modelled
+reims,Reims,France,FR,,0.9,modelled
+rennes,Rennes,France,FR,RNS,0.87,modelled
+reykjavik,Reykjavik,Iceland,IS,KEF,1.41,modelled
+rhodes,Rhodes,Greece,GR,RHO,0.7,modelled
+riga,Riga,Latvia,LV,RIX,0.74,market
+rome,Rome,Italy,IT,FCO CIA,1.24,market
+rotterdam,Rotterdam,Netherlands,NL,RTM,1.15,market
+rouen,Rouen,France,FR,,0.89,modelled
+rovaniemi,Rovaniemi,Finland,FI,RVN,1.21,modelled
+salzburg,Salzburg,Austria,AT,SZG,1.3,market
+san-sebastian,San Sebastian,Spain,ES,EAS,0.87,modelled
+santiago-de-compostela,Santiago de Compostela,Spain,ES,SCQ,0.75,modelled
+santorini,Santorini,Greece,GR,JTR,0.88,modelled
+sarajevo,Sarajevo,Bosnia and Herzegovina,BA,SJJ,0.64,modelled
+seville,Seville,Spain,ES,XRY SVQ,1.11,market
+siena,Siena,Italy,IT,,1.24,modelled
+skopje,Skopje,North Macedonia,MK,SKP,0.6,modelled
+sofia,Sofia,Bulgaria,BG,SOF,0.6,modelled
+sorrento,Sorrento,Italy,IT,,1.24,modelled
+southampton,Southampton,United Kingdom,GB,SOU,1.06,modelled
+split,Split,Croatia,HR,SPU,0.84,modelled
+st-moritz,St. Moritz,Switzerland,CH,,1.34,modelled
+stavanger,Stavanger,Norway,NO,SVG,1.12,modelled
+stockholm,Stockholm,Sweden,SE,NYO VST ARN BMA,1.43,market
+strasbourg,Strasbourg,France,FR,SXB,0.92,modelled
+stuttgart,Stuttgart,Germany,DE,STR,1.23,market
+tallinn,Tallinn,Estonia,EE,TLL,0.76,market
+tampere,Tampere,Finland,FI,TMP,0.97,modelled
+tartu,Tartu,Estonia,EE,,0.76,modelled
+tenerife,Tenerife,Spain,ES,TFS TFN,0.73,modelled
+the-hague,The Hague,Netherlands,NL,,0.99,modelled
+thessaloniki,Thessaloniki,Greece,GR,SKG,0.66,modelled
+tirana,Tirana,Albania,AL,TIA,0.64,modelled
+toulouse,Toulouse,France,FR,TLS,0.87,modelled
+tours,Tours,France,FR,TUF,0.87,modelled
+trieste,Trieste,Italy,IT,TRS,0.92,modelled
+tromso,Tromso,Norway,NO,TOS,1.25,modelled
+trondheim,Trondheim,Norway,NO,TRD,1.12,modelled
+turin,Turin,Italy,IT,,0.88,modelled
+turku,Turku,Finland,FI,TKU,0.97,modelled
+uppsala,Uppsala,Sweden,SE,,1.36,modelled
+utrecht,Utrecht,Netherlands,NL,,0.97,modelled
+valencia,Valencia,Spain,ES,VLC,0.93,market
+valletta,Valletta,Malta,MT,MLA,0.67,modelled
+varna,Varna,Bulgaria,BG,VAR,0.64,modelled
+venice,Venice,Italy,IT,TSF VCE,1.82,market
+verona,Verona,Italy,IT,VRN,0.92,modelled
+vienna,Vienna,Austria,AT,VIE,0.8,market
+vilnius,Vilnius,Lithuania,LT,VNO,0.68,market
+warsaw,Warsaw,Poland,PL,WAW,0.95,market
+wiesbaden,Wiesbaden,Germany,DE,,1.16,modelled
+wroclaw,Wroclaw,Poland,PL,WRO,0.9,modelled
+york,York,United Kingdom,GB,,1.04,modelled
+zadar,Zadar,Croatia,HR,ZAD,0.81,modelled
+zagreb,Zagreb,Croatia,HR,ZAG,0.74,modelled
+zakopane,Zakopane,Poland,PL,,0.95,modelled
+zaragoza,Zaragoza,Spain,ES,ZAZ,0.75,modelled
+zurich,Zurich,Switzerland,CH,ZRH,1.16,market
