@@ -1,6 +1,6 @@
-# Bus Charter Price Calculator
+# Bus Charter and Bus Rental Price Calculator
 
-Open data and a small calculator for the cost of hiring a bus, coach, minibus, minivan or sedan with driver in 218 cities in 39 countries: all of Europe, plus New York.
+Open data and a small calculator for bus charter and bus rental prices: the cost of hiring a bus, coach, minibus, minivan or sedan with driver in 218 cities in 39 countries: all of Europe, plus New York.
 
 - **5,450 guide prices**: 218 cities × 5 services × 5 vehicle sizes, in EUR.
 - **72 intercity routes** with one-way prices.
@@ -9,7 +9,11 @@ Open data and a small calculator for the cost of hiring a bus, coach, minibus, m
 
 The prices are guide "from" prices published by [BCS Charter](https://bcscharter.com), a charter company that arranges coaches and chauffeured vehicles for groups. They are meant for budgeting. For a binding price, use the quote form at [bcscharter.com](https://bcscharter.com) or contact BCS at [bcs-bus.com](https://bcs-bus.com). Data updated December 2026.
 
-## How much does it cost to charter a bus?
+"Bus charter", "bus rental", "charter bus rental", "coach hire" and "coach rental" mean the same service here: the whole vehicle with a professional driver, booked for your group. Self-drive rental without a driver is not covered.
+
+**Using an AI assistant?** The same prices are available as a public MCP server: `https://bcscharter.com/mcp` (no login). See [bcscharter/bus-charter-mcp](https://github.com/bcscharter/bus-charter-mcp).
+
+## How much does it cost to charter or rent a bus?
 
 Typical guide prices for a full-size coach with driver (up to 49 passengers) and for a minibus (up to 16) in the main cities:
 
@@ -144,6 +148,12 @@ The reasoning behind these rules is in [docs/how-pricing-works.md](docs/how-pric
 `price_level` compares cities: 1.00 is the typical level of the main cities. `basis` is `market` when the prices follow the market level of that city and `modelled` when they are derived from the price level of a comparable city nearby.
 
 ## Frequently asked questions
+
+**How much does a bus rental with a driver cost?**
+It is the same price as a bus charter: the tables below and the calculator apply. For groups, "renting a bus" and "chartering a bus" both mean the whole vehicle with a driver.
+
+**Is there an MCP server or API for bus rental and bus charter prices?**
+Yes. The public MCP server `https://bcscharter.com/mcp` estimates prices from this data and can send a request for a binding quote. Details: [bus-charter-mcp](https://github.com/bcscharter/bus-charter-mcp).
 
 **How much does it cost to rent a 50-seater coach for a day in Europe?**
 A full-size coach for a day tour of up to 10 hours and 200 km costs from about €1,000 to €1,100 in Lisbon, Porto or Barcelona, about €1,650 to €1,800 in Paris, Amsterdam, Munich or Vienna, and over €2,000 in Zurich, Stockholm or Venice. See the table above for each city.
