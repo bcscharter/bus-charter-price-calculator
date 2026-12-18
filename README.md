@@ -7,7 +7,7 @@ Open data and a small calculator for the cost of hiring a bus, coach, minibus, m
 - **A calculator** in Python and JavaScript with no dependencies.
 - **A plain-language explanation** of how charter pricing works.
 
-The prices are guide "from" prices published by [BCS Charter](https://bcscharter.com), a charter company that arranges coaches and chauffeured vehicles for groups. They are meant for budgeting. For a binding price, use the quote form at [bcscharter.com](https://bcscharter.com). Data updated December 2026.
+The prices are guide "from" prices published by [BCS Charter](https://bcscharter.com), a charter company that arranges coaches and chauffeured vehicles for groups. They are meant for budgeting. For a binding price, use the quote form at [bcscharter.com](https://bcscharter.com) or contact BCS at [bcs-bus.com](https://www.bcs-bus.com). Data updated December 2026.
 
 ## How much does it cost to charter a bus?
 
@@ -187,4 +187,4 @@ When you use the data, credit it as: **"Bus charter guide prices, BCS Charter (b
 
 ## About BCS Charter
 
-[BCS Charter](https://bcscharter.com) arranges coaches, minibuses and chauffeured cars for groups, events and tours across Europe and in New York: airport transfers, city transfers, hourly hire, day tours and multi-day tours. Instant online quotes are available at [bcscharter.com](https://bcscharter.com).
+[BCS Charter](https://bcscharter.com) arranges coaches, minibuses and chauffeured cars for groups, events and tours across Europe and in New York: airport transfers, city transfers, hourly hire, day tours and multi-day tours. Instant online quotes are available at [bcscharter.com](https://bcscharter.com). More about BCS bus rental with driver in Europe: [bcs-bus.com](https://www.bcs-bus.com).
